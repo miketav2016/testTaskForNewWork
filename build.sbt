@@ -4,7 +4,7 @@ ThisBuild / scalaVersion := "2.13.17"
 
 lazy val root = (project in file("."))
   .settings(
-    name := "scalaHelloWorld"
+    name := "testTaskForNewWork"
   )
 libraryDependencies += "com.typesafe.akka" %% "akka-stream" % "2.8.5"
 

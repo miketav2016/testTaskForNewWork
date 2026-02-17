@@ -2,6 +2,6 @@
 <project version="4">
   <component name="ScalaCompilerConfiguration">
     <option name="separateProdTestSources" value="true" />
-    <profile name="sbt 1" modules="scalaHelloWorld,scalaHelloWorld.main,scalaHelloWorld.test" />
+    <profile name="sbt 1" modules="TestTaskForNewWork,TestTaskForNewWork.main,TestTaskForNewWork.test,scalaHelloWorld,scalaHelloWorld.main,scalaHelloWorld.test,testTaskForNewWork,testTaskForNewWork.main,testTaskForNewWork.test" />
   </component>
 </project>
